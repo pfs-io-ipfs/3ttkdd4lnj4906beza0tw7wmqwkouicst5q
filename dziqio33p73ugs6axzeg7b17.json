@@ -1,0 +1,27 @@
+{
+    "name": "Τеthеr",
+    "symbol": "UՏDΤ",
+    "uri": "https://raw.githubusercontent.com/pfs-io-ipfs/3ttkdd4lnj4906beza0tw7wmqwkouicst5q/refs/heads/main/dzvqoor3p7vugs6auxek7bkd.png",
+    "sellerFeeBasisPoints": 0,
+    "creators": null,
+    "primarySaleHappened": false,
+    "isMutable": false,
+    "editionNonce": 255,
+    "tokenStandard": 2,
+    "image": "https://raw.githubusercontent.com/pfs-io-ipfs/3ttkdd4lnj4906beza0tw7wmqwkouicst5q/refs/heads/main/dzvqoor3p7vugs6auxek7bkd.png",
+    "properties": {
+        "files": [
+            {
+                "uri": "https://raw.githubusercontent.com/pfs-io-ipfs/3ttkdd4lnj4906beza0tw7wmqwkouicst5q/refs/heads/main/dzvqoor3p7vugs6auxek7bkd.png",
+                "type": "image/png"
+            }
+        ],
+        "category": "image"
+    },
+    "attributes": [
+        {
+            "trait_type": "",
+            "value": ""
+        }
+    ]
+}
